@@ -12,7 +12,8 @@ where the central configuration lives.
 | `CONTEXT.md` | what an agent needs to know about this repository, and where the central configuration lives |
 | `SKILLS/`, `KNOWLEDGE/`, `DECISIONS/` | approved repository-local skills, knowledge and decisions |
 
-Changes to this folder go through a reviewed pull request, like code.
+Changes that the project owners ask for are committed directly. Before a
+fundamental change, the owners are asked first.
 
 This repository is public: this folder holds pointers to the global
 configuration only, no group names and no private content.

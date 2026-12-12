@@ -16,4 +16,4 @@ skills:
 expected_config:
   repository: MizeHesab_Document
   path: AI/
-  commit: null  # set to the AI/ commit this repository expects, once the first AI/ pull request is merged
+  commit: null  # to be set to the AI/ commit this repository expects
