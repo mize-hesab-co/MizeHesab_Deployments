@@ -1,0 +1,19 @@
+# docs/AI/AGENT_MANIFEST.yaml
+# Filled from the confirmed pairs in MizeHesab_Document/AI/04_Repositories/group_repository_mapping.yaml.
+repository:
+  id: deployments
+  name: MizeHesab_Deployments
+  visibility: public
+related_groups: []  # public repository: no group names here
+related_agents: []
+global_rules:
+  source: MizeHesab_Document/AI/00_Governance
+repository_rules:
+  source: docs/AI/PROJECT_RULES.md
+skills:
+  global: []  # skill ids from MizeHesab_Document/AI/01_Global_Skills
+  local: []   # skill ids in docs/AI/SKILLS
+expected_config:
+  repository: MizeHesab_Document
+  path: AI/
+  commit: null  # set to the AI/ commit this repository expects, once the first AI/ pull request is merged
