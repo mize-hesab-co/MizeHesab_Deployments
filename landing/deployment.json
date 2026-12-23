@@ -1,8 +1,8 @@
 {
-  "image": "ghcr.io/mize-hesab-co/mizehesab_frontend_landing:cb24e21e308b",
-  "tag": "cb24e21e308b",
-  "previous_tag": "253270333ecb",
-  "commit": "cb24e21e308b48c2c36771a1e012d457506c87be",
+  "image": "ghcr.io/mize-hesab-co/mizehesab_frontend_landing:b005f0b9e64e",
+  "tag": "b005f0b9e64e",
+  "previous_tag": "cb24e21e308b",
+  "commit": "b005f0b9e64ebf945a7930fe35dfa6d10511592c",
   "migration": "none",
-  "created": "2026-12-11T09:43:35Z"
+  "created": "2026-12-23T18:12:48Z"
 }
